@@ -1,3 +1,17 @@
+.text-content {
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    word-break: normal;
+    overflow-wrap: normal;
+}
+
+body, h1, h2, h3, h4, h5, h6, p {
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    word-break: normal;
+    overflow-wrap: normal;
+}
+
 /* =============================================
    1. INTRO – FULL WIDTH HERO
 ============================================= */
@@ -349,6 +363,17 @@ a.btn-secondary:hover {
     align-items: center;
 }
 
+@media (max-width: 767px) {
+    .full-width-background .two-column-button {
+        margin-top: 0 !important;
+        text-align: left !important;
+    }
+
+    .full-width-background .two-column-button .btn-secondary {
+        margin-bottom: 0;
+    }
+}
+
 
 /* =============================================
    9. BREAKER OWN
@@ -373,6 +398,11 @@ a.btn-secondary:hover {
     background-repeat: no-repeat;
     box-sizing: border-box;
 }
+
+.breaker-own-columns.py-5 {
+        padding-top: 20px !important;
+        padding-bottom: 20px !important;
+    }
 
 .breaker-own-container {
     width: 100%;
@@ -403,207 +433,6 @@ a.btn-secondary:hover {
     padding: 0px !important;
 }
 
-/* =============================================
-   10. WORKSHOPS
-============================================= */
-
-.workshops-levels {
-    width: 100%;
-}
-
-.workshop-level {
-    margin-bottom: 80px;
-}
-
-.level-title {
-    margin-bottom: 20px;
-}
-
-.level-description {
-    margin-bottom: 30px;
-}
-
-
-/* Workshop Grid */
-
-.workshops-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 30px;
-}
-
-
-/* Workshop Card */
-
-.workshop-card {
-    width: 100%;
-    min-width: 0;
-    height: auto;
-    box-sizing: border-box;
-    transition: transform 0.25s ease;
-}
-
-.workshop-card:hover {
-    transform: translateY(-4px);
-}
-
-/* Workshop Image */
-
-.workshop-image-wrapper {
-    width: 100%;
-    overflow: hidden;
-}
-
-.workshop-image {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-.workshop-image img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-
-/* Workshop Body */
-
-.workshop-body {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    box-sizing: border-box;
-    gap: 10px;
-    padding: 20px;
-}
-
-/* Workshop Intro */
-
-.workshop-intro {
-    margin-bottom: 30px;
-}
-
-
-/* Workshop Columns */
-
-.workshop-columns {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-}
-
-
-/* Left Column */
-
-.workshop-left {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.workshop-category {
-    display: flex;
-    align-items: center;
-    min-height: 40px;
-    font-weight: 600;
-}
-
-
-/* Right Column */
-
-.workshop-right {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.workshop-meta-row {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    min-height: 40px;
-}
-
-.workshop-meta-row > img {
-    width: 25px;
-    height: 25px;
-    object-fit: contain;
-}
-
-
-/* Difficulty Icons */
-
-.difficulty-icons {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.difficulty-icons img {
-    width: 25px;
-    height: 25px;
-    object-fit: contain;
-}
-
-.difficulty-icons img.active {
-    opacity: 1;
-}
-
-.difficulty-icons img.inactive {
-    opacity: 0.2;
-}
-
-
-/* Bottom Text */
-
-.workshop-bottom {
-    margin-top: 30px;
-}
-
-.workshop-bottom p {
-    margin-bottom: 3px;
-}
-
-
-/* Workshop Description */
-.workshop-description {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    box-sizing: border-box;
-    flex: 0 1 auto;
-    margin: 0;
-    font-size: 16px;
-    line-height: 1.5;
-    overflow-wrap: anywhere;
-}
-
-
-
-/* =============================================
-   11. RESPONSIVE – TABLET
-============================================= */
-
-@media (max-width: 991px) {
-
-    .breaker-own-columns {
-        padding: 50px 0;
-    }
-
-    .breaker-own-row {
-        gap: 20px;
-    }
-
-    .workshop-filter-controls {
-        width: 70%;
-        grid-template-columns: repeat(3, minmax(150px, 1fr));
-    }
-
-    .workshops-grid {
-        grid-template-columns: repeat(2, 333px);
-    }
-}
 
 
 /* =============================================
@@ -691,17 +520,23 @@ a.btn-secondary:hover {
 
     /* Breaker Own */
 
+    section.breaker_own.section--bg-none.py-5,
+    section.breaker.section--bg-none.py-5 {
+        padding-top: 20px !important;
+        padding-bottom: 20px !important;
+    }
+
     .breaker-own-columns {
-        padding: 40px 0;
+        padding: 20px 0 !important;
     }
 
     .breaker-own-row {
         grid-template-columns: 1fr;
-        gap: 15px;
+        gap: 2px;
     }
 
     .breaker-own-column {
-        min-height: 80px;
+        min-height: 40px;
     }
 
 
@@ -1349,9 +1184,36 @@ body.booking-modal-open {
     }
 }
 
+@media (min-width: 768px) and (max-width: 839px) {
+    .cards-grid {
+        grid-template-columns: 336px;
+        justify-content: center;
+        column-gap: 0;
+        row-gap: 60px;
+    }
+}
+
+@media (min-width: 840px) and (max-width: 991px) {
+    .cards-grid {
+        grid-template-columns: repeat(2, 336px);
+        justify-content: center;
+        column-gap: 60px;
+        row-gap: 60px;
+    }
+
+    .cards-grid-item:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+    }
+}
+
 
 .image-fixed {
     width: 100%;
     object-fit: contain;
     object-position: center;
+}
+
+/* Workshop button */
+.workshop-card .btn-form {
+    border-radius: 27px;
 }

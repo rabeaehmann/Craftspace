@@ -23,7 +23,7 @@ $background_image = $img_id
             </div>
 
             <!-- Rechte Spalte mit Button -->
-            <div class="col-md-3 text-end align-self-center">
+            <div class="col-md-3 text-end align-self-center two-column-button">
                 <?php if (!empty($link) && !empty($link['url'])): ?>
                     <a
                         class="btn btn-secondary"

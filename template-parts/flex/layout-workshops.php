@@ -146,11 +146,13 @@ if (!empty($workshops)): ?>
                             </h2>
                         <?php endif; ?>
 
+                       
                         <?php if ($description): ?>
-                            <div class="workshop-description">
+                            <div class="workshop-description" lang="en">
                                 <?php echo esc_html($description); ?>
                             </div>
                         <?php endif; ?>
+
 
                         <?php if ($time || $budget || $difficulty): ?>
                             <div class="workshop-columns">

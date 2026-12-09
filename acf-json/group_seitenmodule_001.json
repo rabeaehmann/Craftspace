@@ -1171,21 +1171,21 @@
                                     "label": "Text",
                                     "name": "text",
                                     "aria-label": "",
-                                    "type": "textarea",
+                                    "type": "text",
                                     "instructions": "",
-                                    "required": false,
-                                    "conditional_logic": false,
+                                    "required": 0,
+                                    "conditional_logic": 0,
                                     "wrapper": {
                                         "width": "",
                                         "class": "",
                                         "id": ""
                                     },
-                                    "rows": 3,
                                     "default_value": "",
-                                    "new_lines": "",
                                     "maxlength": "",
+                                    "allow_in_bindings": 0,
                                     "placeholder": "",
-                                    "acfe_textarea_code": 0,
+                                    "prepend": "",
+                                    "append": "",
                                     "parent_repeater": "field_boxes_items"
                                 },
                                 {
@@ -2533,8 +2533,16 @@
             {
                 "key": "",
                 "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
             }
         ]
     },
-    "modified": 1795712622
+    "modified": 1796827575
 }

@@ -31,3 +31,10 @@ body {
     padding-right: 30px;
   }
 }
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .site-main {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}

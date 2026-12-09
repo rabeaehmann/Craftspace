@@ -66,7 +66,7 @@ $columns = max(1, min(12, $columns));
                 <?php endif; ?>
 
                 <?php if ($txt): ?>
-                    <p class="card-text">
+                    <p class="card-text" lang="en">
                         <?php echo esc_html($txt); ?>
                     </p>
                 <?php endif; ?>

@@ -92,3 +92,10 @@ h6 /*grey detail text*/{
   h3 { font-size: 23.4px; }
   h4 { font-size: 17.6px; }
 }
+
+.text-content {
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    word-break: normal;
+    overflow-wrap: normal;
+}

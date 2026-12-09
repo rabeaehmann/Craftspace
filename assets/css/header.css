@@ -26,6 +26,12 @@ header {
   }
 }
 
+@media (max-width: 767px) {
+  #content {
+    padding-top: 35px;
+  }
+}
+
 .site-title {
   margin: 0;
 }

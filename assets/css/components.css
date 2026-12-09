@@ -927,7 +927,6 @@ a.btn-secondary:hover {
     font-size: 26px;
     line-height: 1.25;
     letter-spacing: -0.286px;
-    overflow-wrap: anywhere;
 }
 
 .workshop-description {

@@ -490,8 +490,8 @@ a.btn-secondary:hover {
     }
 
     .cards-grid .card {
-        width: 336px;
-        max-width: 100%;
+        width: min(333px, calc(100vw - 40px));
+        max-width: calc(100vw - 40px);
     }
 
 
@@ -717,12 +717,14 @@ a.btn-secondary:hover {
 }
 
 .workshop-card {
-    width: 333px;
+    width: min(333px, calc(100vw - 40px));
+    max-width: calc(100vw - 40px);
     height: auto;
     border: 1px solid var(--theme-color-neutral3);
     border-radius: 30px;
     background: var(--theme-color-background);
     overflow: hidden;
+    box-sizing: border-box;
 }
 
 .workshop-card[hidden] {
@@ -748,6 +750,9 @@ a.btn-secondary:hover {
     flex-direction: column;
     gap: 10px;
     padding: 20px;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
 }
 
 .workshop-title {
@@ -766,10 +771,48 @@ a.btn-secondary:hover {
 
 .workshop-description {
     width: 100%;
+    max-width: 100%;
+    min-width: 0;
     flex: 1 0 auto;
     margin: 0;
     font-size: 16px;
     line-height: 1.5;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    box-sizing: border-box;
+}
+
+.workshop-description p,
+.workshop-description div,
+.workshop-description span,
+.workshop-description li,
+.workshop-description td,
+.workshop-description th,
+.workshop-description a,
+.workshop-description strong,
+.workshop-description em {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+.workshop-description img,
+.workshop-description table,
+.workshop-description pre,
+.workshop-description blockquote {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.workshop-description table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+.workshop-description pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
 }
 
 .workshop-columns {
@@ -1179,8 +1222,8 @@ body.booking-modal-open {
     }
 
     .workshop-card {
-        width: 333px;
-        max-width: 333px;
+        width: min(333px, calc(100vw - 40px));
+        max-width: calc(100vw - 40px);
     }
 }
 

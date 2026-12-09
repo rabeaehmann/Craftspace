@@ -149,7 +149,7 @@ if (!empty($workshops)): ?>
                        
                         <?php if ($description): ?>
                             <div class="workshop-description" lang="en">
-                                <?php echo esc_html($description); ?>
+                                <?php echo wp_kses_post($description); ?>
                             </div>
                         <?php endif; ?>
 
